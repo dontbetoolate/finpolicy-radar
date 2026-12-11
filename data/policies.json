@@ -1,5 +1,85 @@
 [
   {
+    "id": "21a5a7727f5eda18f1",
+    "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
+    "source_id": "pbc_news",
+    "source_name": "中国人民银行",
+    "published_at": "2026-12-11",
+    "discovered_at": "2026-12-11T20:49:43+00:00",
+    "updated_at": "2026-12-11T20:49:43+00:00",
+    "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114240587965/index.html",
+    "document_type": "其他政策材料",
+    "applicable_entities": [
+      "未明确"
+    ],
+    "categories": [
+      "数字人民币与支付",
+      "金融标准"
+    ],
+    "keywords": [
+      "数字货币",
+      "金融标准"
+    ],
+    "relevance_score": 9,
+    "importance": 1,
+    "summary": "由我国牵头制定的全球首个法定数字货币ISO国际标准--《数字货币硬件钱包安全参考模型》（ISO 13133:2026）于近日经国际标准化组织(ISO)批准发布。标准明确了法定数字货币硬件钱包的分类方法、系统架构、安全要求等，为各国央行、运营机构、相关产业厂商等开展法定数字货币设计开发与安全治理提供了统一的国际参考规范。",
+    "impact": "可能影响支付产品、清算体系、数字人民币应用、支付机构或商户服务流程。",
+    "analysis_notice": "以上摘要与关注级别由规则自动生成，不代表发布机构观点；请以官方原文为准。"
+  },
+  {
+    "id": "8d7ccc45d834df74d9",
+    "title": "中国人民银行公告﹝2026﹞第31号",
+    "source_id": "pbc_news",
+    "source_name": "中国人民银行",
+    "published_at": "2026-12-11",
+    "discovered_at": "2026-12-11T20:49:42+00:00",
+    "updated_at": "2026-12-11T20:49:42+00:00",
+    "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114325423163/index.html",
+    "document_type": "规范性政策文件",
+    "applicable_entities": [
+      "银行机构"
+    ],
+    "categories": [
+      "银行保险数字化"
+    ],
+    "keywords": [
+      "银行业",
+      "金融机构"
+    ],
+    "relevance_score": 4,
+    "importance": 1,
+    "summary": "中国人民银行定于2027年1月5日发行2027年贺岁普通纪念币和纪念钞，其中普通纪念币1枚，纪念钞1张，均为中华人民共和国法定货币，与同面额人民币等值流通。一、图案 2027年贺岁普通纪念币正面图案为中华人民共和国国徽，并刊国名、年号；",
+    "impact": "可能影响银行保险机构的信息科技治理、数字化建设、外包管理或业务流程。",
+    "analysis_notice": "以上摘要与关注级别由规则自动生成，不代表发布机构观点；请以官方原文为准。"
+  },
+  {
+    "id": "ae8d4bf7de96d1639b",
+    "title": "中国人民银行 澳门金融管理局联合公告",
+    "source_id": "pbc_news",
+    "source_name": "中国人民银行",
+    "published_at": "2026-12-11",
+    "discovered_at": "2026-12-11T20:49:42+00:00",
+    "updated_at": "2026-12-11T20:49:42+00:00",
+    "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121114252827807/index.html",
+    "document_type": "规范性政策文件",
+    "applicable_entities": [
+      "未明确"
+    ],
+    "categories": [
+      "数字人民币与支付"
+    ],
+    "keywords": [
+      "支付",
+      "清算",
+      "反洗钱"
+    ],
+    "relevance_score": 8,
+    "importance": 1,
+    "summary": "为深化内地与澳门金融合作，满足两地居民安全、高效、便捷的跨境汇款需求，中国人民银行、澳门金融管理局共同推动开展内地与澳门快速支付系统互联互通合作（以下简称跨境支付通（内地-澳门））。现就有关事宜公告如下: 一、跨境支付通（内地-澳门）是指通过内地网上支付跨行清算系统与澳门快速支付系统连接，在遵从两地相关法律法规的前提下，为两地居民提供实时跨境支付服务。",
+    "impact": "可能影响支付产品、清算体系、数字人民币应用、支付机构或商户服务流程。",
+    "analysis_notice": "以上摘要与关注级别由规则自动生成，不代表发布机构观点；请以官方原文为准。"
+  },
+  {
     "id": "dcef5a1b65801b864f",
     "title": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
     "source_id": "cac_policy",
@@ -2545,14 +2625,14 @@
     ]
   },
   {
-    "id": "26d2b93538a7b30ffc",
+    "id": "eab1ebf57aa1b96083",
     "title": "中国人民银行 中国证监会令〔2025〕第7号（金融基础设施监督管理办法）",
     "source_id": "pbc_news",
     "source_name": "中国人民银行",
     "published_at": "2025-08-01",
-    "discovered_at": "2026-12-11T03:24:17+00:00",
-    "updated_at": "2026-12-11T03:24:17+00:00",
-    "url": "https://www.pbc.gov.cn/tiaofasi/144941/144957/b71de79692a649a6863b7ba9c9f681b4/index.html",
+    "discovered_at": "2026-12-11T20:49:52+00:00",
+    "updated_at": "2026-12-11T20:49:52+00:00",
+    "url": "https://www.pbc.gov.cn/tiaofasi/144941/144957/2025120610050660916/index.html",
     "document_type": "法律法规与部门规章",
     "applicable_entities": [
       "支付清算与金融基础设施"
