@@ -2,7 +2,7 @@
   {
     "source_id": "pbc_news",
     "source_name": "中国人民银行",
-    "checked_at": "2026-12-20T17:44:50+00:00",
+    "checked_at": "2026-12-20T21:34:45+00:00",
     "ok": true,
     "candidates": 35,
     "accepted": 1,
@@ -13,34 +13,34 @@
   {
     "source_id": "nfra_policy",
     "source_name": "国家金融监督管理总局",
-    "checked_at": "2026-12-20T17:45:06+00:00",
+    "checked_at": "2026-12-20T21:35:01+00:00",
     "ok": true,
     "candidates": 10,
     "accepted": 0,
     "skipped_known": 10,
     "article_errors": 0,
-    "duration_seconds": 4.04
+    "duration_seconds": 5.06
   },
   {
     "source_id": "gov_policy",
     "source_name": "中国政府网",
-    "checked_at": "2026-12-20T17:45:10+00:00",
+    "checked_at": "2026-12-20T21:35:06+00:00",
     "ok": true,
     "candidates": 40,
     "accepted": 0,
     "skipped_known": 37,
     "article_errors": 0,
-    "duration_seconds": 7.38
+    "duration_seconds": 7.14
   },
   {
     "source_id": "cac_policy",
     "source_name": "国家互联网信息办公室",
-    "checked_at": "2026-12-20T17:45:17+00:00",
+    "checked_at": "2026-12-20T21:35:13+00:00",
     "ok": true,
     "candidates": 10,
     "accepted": 0,
     "skipped_known": 1,
     "article_errors": 0,
-    "duration_seconds": 8.88
+    "duration_seconds": 9.36
   }
 ]
