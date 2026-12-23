@@ -2,44 +2,45 @@
   {
     "source_id": "pbc_news",
     "source_name": "中国人民银行",
-    "checked_at": "2026-12-23T16:36:21+00:00",
+    "checked_at": "2026-12-23T21:55:40+00:00",
     "ok": true,
     "candidates": 35,
     "accepted": 1,
     "skipped_known": 18,
     "article_errors": 0,
-    "duration_seconds": 20.41
+    "duration_seconds": 15.71
   },
   {
     "source_id": "nfra_policy",
     "source_name": "国家金融监督管理总局",
-    "checked_at": "2026-12-23T16:36:41+00:00",
-    "ok": false,
-    "error": "All NFRA list endpoints failed: https://www.nfra.gov.cn/cbircweb/DocInfo/SelectDocByItemIdAndChild: 403 Client Error: Forbidden for url: https://www.nfra.gov.cn/cbircweb/DocInfo/SelectDocByItemIdAndChild?itemId=4214&pageSize=50&pageIndex=1&orderBy=builddate; https://big5.nfra.gov.cn/cbircweb/DocInfo",
-    "candidates": 0,
+    "checked_at": "2026-12-23T21:55:56+00:00",
+    "ok": true,
+    "candidates": 10,
     "accepted": 0,
-    "duration_seconds": 1.97
+    "skipped_known": 10,
+    "article_errors": 0,
+    "duration_seconds": 3.43
   },
   {
     "source_id": "gov_policy",
     "source_name": "中国政府网",
-    "checked_at": "2026-12-23T16:36:43+00:00",
+    "checked_at": "2026-12-23T21:55:59+00:00",
     "ok": true,
     "candidates": 40,
     "accepted": 0,
     "skipped_known": 37,
     "article_errors": 0,
-    "duration_seconds": 8.54
+    "duration_seconds": 9.51
   },
   {
     "source_id": "cac_policy",
     "source_name": "国家互联网信息办公室",
-    "checked_at": "2026-12-23T16:36:52+00:00",
+    "checked_at": "2026-12-23T21:56:08+00:00",
     "ok": true,
     "candidates": 10,
     "accepted": 0,
     "skipped_known": 1,
     "article_errors": 0,
-    "duration_seconds": 8.35
+    "duration_seconds": 8.73
   }
 ]
