@@ -10,7 +10,6 @@
     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089947.htm",
     "document_type": "规范性政策文件",
     "applicable_entities": [
-      "银行机构",
       "其他持牌金融机构"
     ],
     "categories": [
@@ -23,7 +22,7 @@
       "信息技术"
     ],
     "relevance_score": 6,
-    "importance": 3,
+    "importance": 1,
     "summary": "财金〔2026〕165号各省、自治区、直辖市、计划单列市财政厅（局）、发展改革委、工业和信息化主管部门、商务主管部门，新疆生产建设兵团财政局、发展改革委、工业和信息化局、商务局，财政部各地监管局，中国人民银行上海总部及各省、自治区、直辖市、计划单列市分行，金融监管总局各监管局，相关银行，相关政府性融资担保、再担保机构：为贯彻落实党中央、国务院关于扩大内需的决策部署，充分发挥财政金融协同促内需政策效应，助力激发民间投资，促进居民消费，现就",
     "impact": "可能影响银行保险机构的信息科技治理、数字化建设、外包管理或业务流程。",
     "analysis_notice": "以上摘要与关注级别由规则自动生成，不代表发布机构观点；请以官方原文为准。"
@@ -2654,14 +2653,14 @@
     ]
   },
   {
-    "id": "eab1ebf57aa1b96083",
+    "id": "26d2b93538a7b30ffc",
     "title": "中国人民银行 中国证监会令〔2025〕第7号（金融基础设施监督管理办法）",
     "source_id": "pbc_news",
     "source_name": "中国人民银行",
     "published_at": "2025-08-01",
-    "discovered_at": "2026-12-29T17:58:49+00:00",
-    "updated_at": "2026-12-29T17:58:49+00:00",
-    "url": "https://www.pbc.gov.cn/tiaofasi/144941/144957/2025120610050660916/index.html",
+    "discovered_at": "2026-12-29T23:35:33+00:00",
+    "updated_at": "2026-12-29T23:35:33+00:00",
+    "url": "https://www.pbc.gov.cn/tiaofasi/144941/144957/b71de79692a649a6863b7ba9c9f681b4/index.html",
     "document_type": "法律法规与部门规章",
     "applicable_entities": [
       "支付清算与金融基础设施"
